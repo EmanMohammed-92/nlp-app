@@ -1,0 +1,7 @@
+streamlit
+spacy
+stanza
+sumy
+nltk
+numpy
+torch<2.16
